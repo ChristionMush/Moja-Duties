@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja Cafe Duty Checklist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="./Screenshot 2025-03-17 143303.png" alt="Moja Cafe Logo" class="logo">
+            <h1>Duty Checklist</h1>
+        </header>
+
+        <!-- Tabs for Opening and Closing -->
+        <div class="tabs">
+            <button id="openingTab" class="tab-button active">Opening Duties</button>
+            <button id="closingTab" class="tab-button">Closing Duties</button>
+        </div>
+
+        <!-- Date Picker -->
+        <div class="date-picker">
+            <label for="date">Date:</label>
+            <input type="date" id="date" value="">
+        </div>
+
+        <!-- Completion Progress -->
+        <div class="progress">
+            <span>Completion: <span id="completion">0%</span></span>
+            <div class="progress-bar">
+                <div class="progress-bar-inner" id="progress-bar"></div>
+            </div>
+        </div>
+
+        <!-- Sliding Tab Content -->
+        <div class="tab-content">
+            <div id="openingDuties" class="checklist">
+                <!-- Opening duties will be dynamically inserted here -->
+            </div>
+            <div id="closingDuties" class="checklist" style="display: none;">
+                <!-- Closing duties will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Bar Manager Info -->
+        <div class="barManager">
+            <label for="barManagerName">Enter your Name:</label>
+            <input type="text" id="barManagerName" placeholder="Enter Bar Manager name">
+            <button id="sendReportButton">Send Report</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
